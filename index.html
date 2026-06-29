@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dark Expense Tracker</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌙 Expense Tracker</h1>
+
+    <div class="input-box">
+        <input type="text" id="title" placeholder="Expense name">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <select id="category">
+            <option value="Food">🍔 Food</option>
+            <option value="Travel">🚌 Travel</option>
+            <option value="Shopping">🛍️ Shopping</option>
+            <option value="Bills">💡 Bills</option>
+        </select>
+
+        <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <div class="categories">
+        <div class="category food">
+            <h2>🍔 Food</h2>
+            <ul id="Food"></ul>
+        </div>
+
+        <div class="category travel">
+            <h2>🚌 Travel</h2>
+            <ul id="Travel"></ul>
+        </div>
+
+        <div class="category shopping">
+            <h2>🛍️ Shopping</h2>
+            <ul id="Shopping"></ul>
+        </div>
+
+        <div class="category bills">
+            <h2>💡 Bills</h2>
+            <ul id="Bills"></ul>
+        </div>
+    </div>
+
+    <div class="total-box">
+        Total Spent: ₹ <span id="total">0</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

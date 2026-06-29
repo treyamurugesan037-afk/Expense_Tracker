@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1f1f2e, #0b0b12);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #9f7aea;
+}
+
+.input-box {
+    background: #151522;
+    padding: 20px;
+    border-radius: 16px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #222235;
+    color: white;
+}
+
+button {
+    background: linear-gradient(135deg, #9f7aea, #6b46c1);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.category {
+    background: #151522;
+    padding: 15px;
+    border-radius: 16px;
+    min-height: 180px;
+}
+
+.category h2 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.food h2 { color: #ff9f43; }
+.travel h2 { color: #1dd1a1; }
+.shopping h2 { color: #54a0ff; }
+.bills h2 { color: #ff6b6b; }
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #222235;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.total-box {
+    margin-top: 25px;
+    background: #1a1a2e;
+    padding: 15px;
+    text-align: center;
+    border-radius: 16px;
+    font-size: 20px;
+    color: #9f7aea;
+}
